@@ -1,9 +1,7 @@
 // file: .vscode/extensions.json
 {
     "recommendations": [
-        "eamodio.gitlens",
         "bierner.markdown-preview-github-styles",
-        "mhutchie.git-graph",
         "ms-python.python",
         "ms-python.vscode-pylance",
         "aaron-bond.better-comments",
@@ -11,5 +9,6 @@
         "ms-python.pylint",
         "charliermarsh.ruff",
         "tamasfe.even-better-toml",
+        "donjayamanne.githistory",
     ]
 }
